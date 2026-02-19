@@ -1,0 +1,17 @@
+# secrets
+**/.env
+**/*.pem
+**/*.key
+local.settings.json
+
+
+# artifacts
+*.zip
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# ide
+.vscode/
